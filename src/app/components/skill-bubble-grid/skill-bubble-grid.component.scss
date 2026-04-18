@@ -1,0 +1,12 @@
+.bubbleGrid {
+    display: flex;        
+    flex-wrap: wrap;    
+    justify-content: center; 
+  
+    margin: 0 20%;
+    max-width: 100%;
+  }
+
+html, body {
+    overflow-x: hidden;
+  }

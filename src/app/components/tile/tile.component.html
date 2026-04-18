@@ -1,0 +1,24 @@
+<div 
+  class="tile"
+  [class.expanded]="isExpanded"
+  [style.background-image]="'url(' + image + ')'"
+  (click)="expand()"
+>
+
+  <div class="front">
+    <h3>{{ title }}</h3>
+
+    <p *ngIf="isExpanded" class="extra">
+      {{ content }}
+    </p>
+
+    <button 
+      *ngIf="isExpanded" 
+      class="close-btn"
+      (click)="close(); $event.stopPropagation()"
+    >
+      ✕
+    </button>
+  </div>
+
+</div>

@@ -1,0 +1,25 @@
+.round {
+  background-color: white;
+  width: 150px;
+  height: 150px;
+  clip-path: circle(50px);
+  
+  display: flex;              /* 👈 add */
+  align-items: center;        /* 👈 add */
+  justify-content: center;    /* 👈 add */
+}
+
+.round fa-icon {
+  font-size: 70px;   /* 👈 increase this */
+  color: #1E2A44;
+}
+
+h3 {
+    font-family: 'Montserrat', sans-serif;
+    color:white;
+    text-align: center;
+  }
+
+html, body {
+    overflow-x: hidden;
+  }

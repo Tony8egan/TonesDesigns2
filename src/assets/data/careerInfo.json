@@ -1,0 +1,22 @@
+[
+    {
+      "title": "Software Engineer",
+      "content": "Angular, TypeScript, Node.js, SQL...",
+      "image": "assets/ericssonLogo.png"
+    },
+    {
+      "title": "Postgrad",
+      "content": "Worked at XYZ as frontend dev...",
+      "image": "assets/ULLogo.png"
+    },
+    {
+      "title": "Customer Success",
+      "content": "BSc in Computer Science...",
+      "image": "assets/altify_logo.jpeg"
+    },
+    {
+      "title": "Undergrad",
+      "content": "Worked at ABC as fullstack dev...",
+      "image": "assets/ULLogo.png"
+    }
+  ]

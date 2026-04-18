@@ -1,0 +1,92 @@
+.bio {
+ background: linear-gradient(to bottom right, #dcd5c6, #F1EADA);
+}
+
+/* Container for image and text */
+.image-container {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  padding-top:5%;
+}
+
+/* Image */
+.profile-img {
+  width: 37%;
+  display: block;
+  margin-left: 45%;
+}
+
+/* Text overlay */
+.overlay-text {
+  position: absolute;
+  top: 1%;
+  left: 10%;
+  color: white;                 /* IMPORTANT: use white, not black */
+  mix-blend-mode: difference;   /* this creates the inversion effect */
+  isolation: isolate;           /* prevents weird blending issues */
+}
+
+.overlay-text h1 {
+  font-size: 12rem;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  margin: 0;
+
+  mix-blend-mode: revert-layer;
+}
+
+.overlay-text h2 {
+  font-size: 3rem;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 350;
+  margin: 0;
+}
+
+.overlay-text p {
+  font-size: 2rem;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 180;
+  margin: 0;
+}
+
+/* Container controls positioning and layout */
+.parent-container {
+  position: relative;
+}
+
+.icon-container {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #F1EADA;
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.icon:hover {
+  transform: scale(1.1);
+}
+
+html, body {
+  overflow-x: hidden;
+}

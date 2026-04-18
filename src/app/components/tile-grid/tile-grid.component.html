@@ -1,0 +1,13 @@
+<div class="grid-section">
+  <H1 >Work & Education</H1>
+<div class="hex-grid">
+  <app-tile 
+    *ngFor="let tile of tiles; let i = index"
+    [title]="tile.title"
+    [content]="tile.content"
+    [image]="tile.image"
+    [class.left]="i % 2 === 0"
+    [class.right]="i % 2 === 1"
+  ></app-tile>
+</div>
+</div>

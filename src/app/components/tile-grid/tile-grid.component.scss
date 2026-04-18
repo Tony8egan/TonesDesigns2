@@ -1,0 +1,37 @@
+.hex-grid {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centers overall stack */
+  row-gap: 0px;      /* vertical overlap so hexes interlock */
+  padding-top: 5%;
+}
+
+/* Left tiles (odd-indexed) */
+.hex-grid app-tile.left {
+  transform: translateX(-60px); /* shift left-of-center */
+}
+
+/* Right tiles (even-indexed) */
+.hex-grid app-tile.right {
+  transform: translateX(60px); /* shift right-of-center */
+}
+
+/* Optional smooth transition on hover/expand */
+.hex-grid app-tile {
+  transition: transform 0.3s;
+}
+
+.grid-section  H1{
+  margin-bottom: 4rem; /* space below H1 */
+  text-align:center;
+
+  color:white;
+  font-size: 4rem;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 480;
+  margin-top: 10%;
+}
+
+html, body {
+  overflow-x: hidden;
+}
